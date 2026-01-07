@@ -26,7 +26,7 @@ console.log("TEST ENV:", process.env.CLOUDINARY_API_KEY);
 app.use("/api/search", searchRoutes);
 
 
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`🚀 Backend running on http://localhost:${PORT}`);
 });
